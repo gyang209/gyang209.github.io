@@ -140,6 +140,50 @@
         color: var(--ink);
       }
 
+      .showcase {
+        display: grid;
+        gap: 1.25rem;
+        margin-top: 1.75rem;
+      }
+
+      .showcase-overview,
+      .comparison figure {
+        min-width: 0;
+        margin: 0;
+      }
+
+      .showcase img {
+        display: block;
+        width: 100%;
+        max-height: 34rem;
+        border: 1px solid var(--line);
+        border-radius: .4rem;
+        background: #fff;
+        object-fit: contain;
+      }
+
+      .showcase a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      .showcase-overview img {
+        max-height: 38rem;
+        margin-inline: auto;
+      }
+
+      .comparison {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .showcase figcaption {
+        padding-top: .5rem;
+        color: var(--muted);
+        font-size: .85rem;
+      }
+
       .details {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -175,6 +219,8 @@
         header { padding-top: 3.5rem; }
         section { padding-block: 2rem; }
         .details { grid-template-columns: 1fr; gap: .8rem; }
+        .comparison { grid-template-columns: 1fr; }
+        .showcase img { max-height: none; }
       }
 
       @media (prefers-reduced-motion: reduce) {
@@ -210,6 +256,42 @@
           <p>An app where users can explore simple calming methods and keep a private diary of what they notice and try—what helped, what didn’t, and what they may want to try next.</p>
           <p>Stillroom can also offer a small suggestion about which ideas might fit their situation and point them to more in-depth information from cited sources.</p>
           <p class="project-note">User feedback: “too much text, need more simply design.”</p>
+          <div class="showcase" id="project-screenshots" aria-label="Stillroom interface screenshots">
+            <figure class="showcase-overview">
+              <a href="./assets/stillroom-overview.png" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/stillroom-overview.png" alt="Stillroom welcome screen, safety notice, and check-in form" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Stillroom interface</figcaption>
+            </figure>
+            <div class="comparison">
+              <figure>
+                <a href="./assets/stillroom-app-info-before.png" target="_blank" rel="noopener noreferrer">
+                  <img src="./assets/stillroom-app-info-before.png" alt="Stillroom app guide before the interface update" loading="lazy" decoding="async">
+                </a>
+                <figcaption>App guide · before</figcaption>
+              </figure>
+              <figure>
+                <a href="./assets/stillroom-app-info-after.png" target="_blank" rel="noopener noreferrer">
+                  <img src="./assets/stillroom-app-info-after.png" alt="Stillroom app guide after the interface update" loading="lazy" decoding="async">
+                </a>
+                <figcaption>App guide · after</figcaption>
+              </figure>
+            </div>
+            <div class="comparison">
+              <figure>
+                <a href="./assets/stillroom-step4-before.png" target="_blank" rel="noopener noreferrer">
+                  <img src="./assets/stillroom-step4-before.png" alt="Stillroom reflection step before the interface update" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Reflection step · before</figcaption>
+              </figure>
+              <figure>
+                <a href="./assets/stillroom-step4-after.png" target="_blank" rel="noopener noreferrer">
+                  <img src="./assets/stillroom-step4-after.png" alt="Stillroom reflection step after the interface update" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Reflection step · after</figcaption>
+              </figure>
+            </div>
+          </div>
         </section>
 
         <section aria-labelledby="part-heading">
