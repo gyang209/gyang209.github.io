@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7f3">
+    <meta name="description" content="Stillroom: A Private Space for Reflection — a project by Gabrielle Yang.">
+    <meta property="og:title" content="Stillroom: A Private Space for Reflection">
+    <meta property="og:description" content="A project by Gabrielle Yang.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:,">
+    <title>Stillroom: A Private Space for Reflection — Gabrielle Yang</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f7f7f3;
+        --ink: #202921;
+        --muted: #5a645d;
+        --line: #d6ddd5;
+        --green: #23574a;
+        --soft-green: #e8efea;
+        --accent: #b25237;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * { box-sizing: border-box; }
+
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+
+      a { color: inherit; }
+
+      .page {
+        width: min(100% - 2rem, 54rem);
+        margin-inline: auto;
+      }
+
+      .topline {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-block: 1.25rem;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font-size: .82rem;
+      }
+
+      header { padding-block: clamp(3.5rem, 10vw, 7.5rem) 3rem; }
+
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: var(--green);
+        font-size: .78rem;
+        font-weight: 700;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 13ch;
+        margin: 0;
+        font-size: clamp(2.5rem, 8vw, 5rem);
+        font-weight: 650;
+        letter-spacing: -.055em;
+        line-height: 1.04;
+      }
+
+      .intro {
+        max-width: 38rem;
+        margin: 1.5rem 0 0;
+        color: var(--muted);
+        font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+      }
+
+      main { padding-bottom: 3rem; }
+
+      section {
+        padding-block: 2.5rem;
+        border-top: 1px solid var(--line);
+      }
+
+      h2 {
+        margin: 0 0 1rem;
+        color: var(--green);
+        font-size: clamp(1.55rem, 5vw, 2rem);
+        font-weight: 650;
+        letter-spacing: -.035em;
+        line-height: 1.2;
+      }
+
+      p { max-width: 42rem; margin: 0 0 1rem; }
+      p:last-child { margin-bottom: 0; }
+
+      .project-note {
+        margin-top: 1.5rem;
+        padding: 1rem 1.15rem;
+        border-left: 3px solid var(--accent);
+        background: var(--soft-green);
+        color: var(--ink);
+      }
+
+      .details {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .75rem 1.5rem;
+        margin-top: 1.5rem;
+      }
+
+      .detail {
+        padding-top: .75rem;
+        border-top: 1px solid var(--line);
+      }
+
+      .detail-label {
+        display: block;
+        margin-bottom: .25rem;
+        color: var(--muted);
+        font-size: .76rem;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+
+      footer {
+        padding-block: 1.5rem 2.5rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: .85rem;
+      }
+
+      @media (max-width: 520px) {
+        .page { width: min(100% - 2.25rem, 54rem); }
+        .topline { font-size: .74rem; }
+        header { padding-top: 3.5rem; }
+        section { padding-block: 2rem; }
+        .details { grid-template-columns: 1fr; gap: .8rem; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="topline">
+        <span>Gabrielle Yang</span>
+        <span>Stillroom · Replit</span>
+      </div>
+
+      <header>
+        <p class="eyebrow">Client project · Owner</p>
+        <h1>Stillroom: A Private Space for Reflection</h1>
+        <p class="intro">An app where users can explore simple calming methods and keep a private diary of what they notice and try.</p>
+      </header>
+
+      <main>
+        <section aria-labelledby="problem-heading">
+          <h2 id="problem-heading">Problem</h2>
+          <p>Feeling overwhelmed by thoughts and feelings can disrupt daily routines. Stillroom explores a diary-like system where users can express what they’re thinking and feeling, then explore known strategies with an explanation of why each can be effective.</p>
+        </section>
+
+        <section aria-labelledby="built-heading">
+          <h2 id="built-heading">What the team built</h2>
+          <p>An app where users can explore simple calming methods and keep a private diary of what they notice and try—what helped, what didn’t, and what they may want to try next.</p>
+          <p>Stillroom can also offer a small suggestion about which ideas might fit their situation and point them to more in-depth information from cited sources.</p>
+          <p class="project-note">User feedback: “too much text, need more simply design.”</p>
+        </section>
+
+        <section aria-labelledby="part-heading">
+          <h2 id="part-heading">My part</h2>
+          <p>I worked alone. My role was Owner. The biggest challenge was interface design and maintaining a consistent and efficient workflow.</p>
+          <p>Next step: test and tweak the workflow design more.</p>
+          <div class="details" aria-label="Project details">
+            <div class="detail"><span class="detail-label">Tools</span>Replit</div>
+            <div class="detail"><span class="detail-label">Tester count</span>2</div>
+            <div class="detail"><span class="detail-label">User feedback</span>Add tracking of patterns over time</div>
+            <div class="detail"><span class="detail-label">Target job titles</span>Business Systems Analyst · AI Implementation Specialist · AI Operations Specialist · Technology Consulting Analyst · Data Analyst</div>
+          </div>
+        </section>
+      </main>
+
+      <footer>Stillroom: A Private Space for Reflection · Gabrielle Yang</footer>
+    </div>
+  </body>
+</html>
